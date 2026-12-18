@@ -1,0 +1,14 @@
+path: datasets/SCB5_Teacher_Behavior_Stand_BlackBoard_Screen
+train: images/train
+val: images/val
+
+nc: 8
+names:
+  - guide
+  - answer
+  - On-stage interaction
+  - blackboard-writing
+  - teacher
+  - stand
+  - screen
+  - blackBoard
